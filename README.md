@@ -18,7 +18,7 @@
 
 - ⚡ Fun fact **I enjoy turning real-world needs into web apps—from cloud storage and POS systems to educational and company websites.**
 
-- 👨‍💻 All of my projects are available at **[https://akukal.my.id](https://akukal.my.id)**
+- 👨‍💻 All of my projects are available at **[https://akukal.my.id](https://akukal.my.id/insight)**
 
 - 📄 Know about my experiences **[https://akukal.my.id](https://akukal.my.id)**
 
