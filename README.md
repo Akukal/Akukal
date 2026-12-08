@@ -36,8 +36,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-orange-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-orange.svg" />
-    <img alt="Orange snake animation" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-orange.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akukal/Akukal/output/github-snake-orange-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akukal/Akukal/output/github-snake-orange.svg" />
+    <img alt="Orange snake animation" src="https://raw.githubusercontent.com/Akukal/Akukal/output/github-snake-orange.svg" />
   </picture>
 </p>
