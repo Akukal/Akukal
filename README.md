@@ -127,7 +127,7 @@ const haikal = {
 ### 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=akukal&theme=gruvbox&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
+  <img src="./profile/trophy.svg" alt="Trophies" />
 </p>
 
 ---
