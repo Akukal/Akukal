@@ -34,8 +34,10 @@
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Akukal)](https://git.io/streak-stats)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akukal/Akukal/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akukal/Akukal/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/Akukal/Akukal/output/github-snake.svg" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-orange-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-orange.svg" />
+    <img alt="Orange snake animation" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-orange.svg" />
+  </picture>
+</p>
