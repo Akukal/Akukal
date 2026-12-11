@@ -29,7 +29,7 @@ const haikal = {
   role: "Web Developer",
   location: "Indonesia",
   languages: ["TypeScript", "JavaScript", "PHP", "Go", "Python"],
-  frameworks: ["Laravel", "Vue", "React", "Next.js", "NestJS"],
+  frameworks: ["Laravel", "Vue", "React", "Next.js", "NestJS", "Python"],
   currentlyWorkingOn: ["Git Drive", "TEFA UHT Company Profile"],
   currentlyLearning: ["Backend Architecture", "System Design"],
   openTo: ["Open-source collaboration", "Freelance projects"],
